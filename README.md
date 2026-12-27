@@ -3,7 +3,7 @@
 
 <div align="center">
 
-# Rami Launcher27
+# Rami Launcher27 – Free iOS-Style Android Launcher by Ramim
 
 ### The elegance of iOS. The freedom of Android.
 
