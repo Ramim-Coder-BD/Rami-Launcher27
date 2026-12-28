@@ -9,7 +9,7 @@
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-3.4_Beta-007AFF?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Coming_Soon-FF9500?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Released-FF9500?style=for-the-badge)
 ![Free](https://img.shields.io/badge/Price-Free-34C759?style=for-the-badge)
 
 **Beautiful. Personal. Yours.**
