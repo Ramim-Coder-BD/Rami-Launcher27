@@ -8,8 +8,8 @@
 ### The elegance of iOS. The freedom of Android.
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-3.4_Beta-007AFF?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Released-FF9500?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-Beta_1.0-007AFF?style=for-the-badge)
+![Build](https://img.shields.io/badge/Build-19-FF9500?style=for-the-badge)
 ![Free](https://img.shields.io/badge/Price-Free-34C759?style=for-the-badge)
 
 **Beautiful. Personal. Yours.**
@@ -59,9 +59,9 @@ Explore the design and features of Rami Launcher27.
 ## 🚀 Download & Availability
 
 > [!NOTE]
-> **Rami Launcher27 v3.4 Beta is now available!**
+> **Rami Launcher27 Beta 1.0 (Build 19)**
 >
-> **[Download APK](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/download/v3.4-beta/Rami-Launcher27.apk)**
+> **[Check available APKs on GitHub Releases](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases)** and look for Beta 1.0 (Build 19) before downloading.
 
 ⭐ Star this repository to show your support.
 
