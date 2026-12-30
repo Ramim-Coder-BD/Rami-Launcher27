@@ -1,63 +1,118 @@
-[![Rami Launcher27 for Android by Ramim](https://github.com/user-attachments/assets/c811c31b-9215-4223-b731-d1b4f3a16fc4)](https://ramim-coder-bd.github.io/Rami-Launcher27/)
+<img width="2172" height="724" alt="ChatGPT Image Dec 27, 2026, 10_51_31 PM" src="https://github.com/user-attachments/assets/c811c31b-9215-4223-b731-d1b4f3a16fc4" />
 
-# Rami Launcher27 – Free iOS-Style Launcher for Android
 
-Give your Android home screen an iOS-inspired layout with glass icons, live widgets and an App Library. Swipe down to find a contact, put the weather beside your calendar or keep your favorite apps in the dock.
+<div align="center">
 
-**[Download the Android APK](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/download/v3.4-beta/Rami-Launcher27.apk)** · **v3.4 Beta** · 3.9 MB · Free
+# Rami Launcher27 – Free iOS-Style Android Launcher by Ramim
 
-[Official website](https://ramim-coder-bd.github.io/Rami-Launcher27/) · [Release notes](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/tag/v3.4-beta) · [All releases](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases) · [Screenshots](#screenshots)
+### The elegance of iOS. The freedom of Android.
 
-> [!NOTE]
-> The beta is available now. If you run into a bug, [report it on GitHub](https://github.com/Ramim-Coder-BD/Rami-Launcher27/issues/new) and include your phone model and Android version.
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Version](https://img.shields.io/badge/Version-3.4_Beta-007AFF?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Released-FF9500?style=for-the-badge)
+![Free](https://img.shields.io/badge/Price-Free-34C759?style=for-the-badge)
 
-## How to install Rami Launcher27
+**Beautiful. Personal. Yours.**
 
-1. On your Android phone, [download Rami-Launcher27.apk](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/download/v3.4-beta/Rami-Launcher27.apk) from GitHub Releases.
-2. Open the APK from **Downloads**. Review any Android prompts and tap **Install**.
-3. Open **Rami Launcher27** and choose it as your default home app.
-
-**Want to switch back?** Open **Settings → Apps → Default apps → Home app** and select your previous launcher. Menu names vary by phone.
-
-## What you can customize
-
-| Feature | What you can do |
-| --- | --- |
-| Home screen | Arrange apps in folders, change icon sizes and lock your layout. |
-| Glass icons | Switch between clear and tinted icons and adjust the glass effect. |
-| Widgets | Check the weather, time, battery level and calendar at a glance. |
-| App Library | Browse apps by category or search by name. |
-| Swipe-down search | Find an app or contact directly from your home screen. |
-| Wallpapers | Choose a built-in wallpaper or use your own photo. |
-| Notification badges | See which apps have new notifications. |
-| Motion and touch | Adjust animation speed and vibration feedback. |
-
-## Screenshots
-
-[Browse nine individual screens on the website](https://ramim-coder-bd.github.io/Rami-Launcher27/#preview) or open the galleries below.
-
-![Rami Launcher27 on Android — screenshot gallery 1 of 3](https://github.com/user-attachments/assets/de25714e-9407-4d3a-b102-ad87366360df)
-
-![Rami Launcher27 on Android — screenshot gallery 2 of 3](https://github.com/user-attachments/assets/5d50d2a3-fb4c-4a3d-8469-275950d9870d)
-
-![Rami Launcher27 on Android — screenshot gallery 3 of 3](https://github.com/user-attachments/assets/6bc62821-5639-4916-924f-e11e0f01556d)
-
-## Feedback and updates
-
-- **[Report a bug](https://github.com/Ramim-Coder-BD/Rami-Launcher27/issues/new?title=%5BBug%5D%20)** — Include the launcher version, steps to reproduce the issue and what you expected to happen. A screenshot or short recording helps.
-- **[Suggest a feature](https://github.com/Ramim-Coder-BD/Rami-Launcher27/issues/new?title=%5BFeature%5D%20)** — Tell me what you want to do on your home screen.
-- **Follow new releases** — Choose **Watch → Custom → Releases** at the top of this repository.
-
-## Support development
-
-I’m [Ramim](https://github.com/Ramim-Coder-BD), an Android developer from Bangladesh. Rami Launcher27 is free to use. If you’d like to support development, you can star the repository or buy me a coffee via bKash.
-
-**bKash**  `+8801756799402`
-
-Donations are optional. All features are free.
+</div>
 
 ---
 
-Rami Launcher27 is an independent Android launcher inspired by iOS. Apple Inc. does not sponsor, endorse or develop this project. All trademarks belong to their respective owners.
+## 👋 Welcome to Rami Launcher27
 
-**Designed and developed by [Ramim](https://github.com/Ramim-Coder-BD) in Bangladesh 🇧🇩**
+Love the look and feel of iOS but use an Android device?
+
+Rami Launcher27 brings an iOS-inspired experience to your Android phone, combining elegant visuals, glass-style effects, smooth animations, and powerful customization.
+
+Personalize your home screen, organize your favorite apps, and enjoy a fresh experience without changing your device.
+
+---
+
+## ✨ Key Features
+
+| Feature | Description |
+|:---|:---|
+| 💎 Glass UI | Beautiful translucent effects and modern visuals |
+| 📱 Home Screen | Customizable layouts and folders |
+| 🔍 Smart Search | Instantly find apps and contacts |
+| 🧩 Widgets | Weather, calendar, clock and battery widgets |
+| 📂 App Library | Automatically organized application categories |
+| 🎨 Personalization | Customize wallpapers and home screen appearance |
+| 🔔 Notification Badges | Stay updated with app notifications |
+| 🌊 Animations | Smooth app opening and closing effects |
+| ☁️ Weather | Weather information at a glance |
+| ❤️ Completely Free | Enjoy all features without premium charges |
+
+---
+
+## 📸 App Screenshots
+
+Explore the design and features of Rami Launcher27.
+
+<img width="1800" height="1470" alt="download" src="https://github.com/user-attachments/assets/de25714e-9407-4d3a-b102-ad87366360df" />
+<img width="1800" height="1470" alt="download (1)" src="https://github.com/user-attachments/assets/5d50d2a3-fb4c-4a3d-8469-275950d9870d" />
+<img width="1800" height="1470" alt="download (2)" src="https://github.com/user-attachments/assets/6bc62821-5639-4916-924f-e11e0f01556d" />
+ 
+
+---
+
+## 🚀 Download & Availability
+
+> [!NOTE]
+> **Rami Launcher27 v3.4 Beta is now available!**
+>
+> **[Download APK](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/download/v3.4-beta/Rami-Launcher27.apk)**
+
+⭐ Star this repository to show your support.
+
+🔔 Watch this repository to receive release notifications.
+
+[View Releases](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases)
+
+---
+
+## 💬 Feedback & Suggestions
+
+Your feedback helps make Rami Launcher27 better.
+
+Whether you have a feature request, a design suggestion, or a bug report, I would love to hear from you.
+
+[Report a Bug](https://github.com/Ramim-Coder-BD/Rami-Launcher27/issues/new) • [Suggest a Feature](https://github.com/Ramim-Coder-BD/Rami-Launcher27/issues/new)
+
+---
+
+## ☕ Buy Me a Coffee
+
+Rami Launcher27 is completely free to use.
+
+If you enjoy my work and would like to support future development, you can buy me a coffee.
+
+Your support helps me improve the launcher, fix bugs, and develop new features.
+
+### 🇧🇩 Support via bKash
+
+**bKash Number:** `+8801756799402`
+
+Every contribution is appreciated, and donations are entirely optional. All features will remain free regardless of whether you donate.
+
+---
+
+## 📌 Disclaimer
+
+Rami Launcher27 is an independent Android launcher inspired by iOS design.
+
+This project is not affiliated with, endorsed by, or sponsored by Apple Inc. All trademarks belong to their respective owners.
+
+---
+
+<div align="center">
+
+### Made with ❤️ in Bangladesh 🇧🇩
+
+**Designed & Developed by Ramim**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Ramim--Coder--BD-181717?style=for-the-badge&logo=github)](https://github.com/Ramim-Coder-BD)
+
+Thank you for supporting Rami Launcher27.
+
+</div>
