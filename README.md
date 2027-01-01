@@ -9,10 +9,10 @@
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-Beta_1.0-007AFF?style=for-the-badge)
-![Build](https://img.shields.io/badge/Build-19-FF9500?style=for-the-badge)
+![Build](https://img.shields.io/badge/Build-21-FF9500?style=for-the-badge)
 ![Free](https://img.shields.io/badge/Price-Free-34C759?style=for-the-badge)
 
-**Beautiful. Personal. Yours.**
+**[Beta 1.0 (Build 21) is available · See the icon fixes and download the APK](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/tag/v1.0.0-beta.21)**
 
 </div>
 
@@ -58,10 +58,12 @@ Explore the design and features of Rami Launcher27.
 
 ## 🚀 Download & Availability
 
-> [!NOTE]
-> **Rami Launcher27 Beta 1.0 (Build 19)**
+> [!TIP]
+> **New public beta · Build 21**  
+> Fixed blank white icons, improved logo contrast and added seven app icon styles.  
+> **[Download the Build 21 APK](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/download/v1.0.0-beta.21/Rami-Launcher27.apk)** · [What changed since Build 19](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases/tag/v1.0.0-beta.21)
 >
-> **[Check available APKs on GitHub Releases](https://github.com/Ramim-Coder-BD/Rami-Launcher27/releases)** and look for Beta 1.0 (Build 19) before downloading.
+> Already on Build 19? Open the APK and tap **Update**. No uninstall needed.
 
 ⭐ Star this repository to show your support.
 
